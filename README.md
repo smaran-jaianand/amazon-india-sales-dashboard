@@ -37,16 +37,16 @@ The original workbook contains 10,000 orders and 13 columns, dated January 1, 20
 
 ## 6. Key findings
 
-1. Delivered and shipped orders produced **₹14.01 crore in sales** and **₹3.32 crore in profit**, a **23.67%** margin. July 2026 was the strongest sales month in the dataset, at **₹57.05 lakh**.
-2. Electronics & Mobiles made up **79.31% of sales**. Laptop Backpack led individual products at **₹2.41 crore**.
-3. **485 returns (4.85%)** and **500 cancellations (5.00%)** represented **₹1.56 crore** in order value. Electronics & Mobiles accounted for **₹1.24 crore** of that amount.
-4. UPI was the largest payment method by sales (**₹7.04 crore**). Amazon FBA led fulfillment at **₹9.71 crore**, and Maharashtra was the leading state at **₹2.66 crore**. These figures show where volume is concentrated, not which channel causes better results.
+1. **Sales and profit:** Delivered and shipped orders brought in ₹14.01 crore in sales and ₹3.32 crore in profit, a 23.67% margin. July 2026 had the highest monthly sales at ₹57.05 lakh.
+2. **Products:** Electronics & Mobiles accounted for 79.31% of sales. Laptop Backpack was the top product by sales at ₹2.41 crore.
+3. **Returns and cancellations:** There were 485 returns (4.85%) and 500 cancellations (5.00%). Together, they accounted for ₹1.56 crore in order value, including ₹1.24 crore from Electronics & Mobiles.
+4. **Payments, fulfillment and states:** UPI led payments by sales (₹7.04 crore), Amazon FBA led fulfillment (₹9.71 crore), and Maharashtra led states (₹2.66 crore). These totals show where sales are concentrated, not which method performs best.
 
 ## 7. Recommendations
 
-1. Break down Electronics & Mobiles returns and cancellations by SKU and reason. Start with the biggest sources of lost order value instead of applying one policy across categories.
-2. Prioritize stock planning for the highest-selling SKUs. Track stockouts and cancellation reasons before adding inventory so the team can separate availability problems from other causes.
-3. Use UPI and FBA as starting points for checkout and fulfillment monitoring because they carry the most sales. Compare rates rather than raw counts before moving volume between methods.
+1. Start with returns and cancellations in Electronics & Mobiles. Check which products account for the most order value and record the reasons before deciding what to change.
+2. Keep a closer eye on stock for top sellers such as Laptop Backpack. Check whether items were out of stock when orders were cancelled before increasing inventory.
+3. Compare failed-payment rates by payment method and return rates by fulfillment method. Start with UPI and Amazon FBA because they account for the most sales, but compare rates rather than raw counts.
 
 ## 8. How to use the dashboard
 
